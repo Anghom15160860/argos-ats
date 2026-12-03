@@ -127,5 +127,3 @@ PRs are opened and merged manually on GitHub (this repo does not use the `gh` CL
 ## License
 
 [MIT](./LICENSE) © 2026 Luiggi.
-
-a
